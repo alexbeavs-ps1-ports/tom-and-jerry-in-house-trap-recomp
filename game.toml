@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Tom and Jerry in House Trap"
+id = "SLUS-01191"
+players = 1
+exe = "disc/SLUS_011.91"
+disc = "disc/Tom and Jerry in House Trap (USA).cue"
+discs = ["disc/Tom and Jerry in House Trap (USA).cue"]
+disc_serials = ["SLUS-01191"]
+load_address = "0x80010000"
+entry_pc = "0x800137F0"
+text_size = "0x0002C000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Tom and Jerry in House Trap (USA) (Track 1).bin"
+cue_name = "Tom and Jerry in House Trap (USA).cue"
+boot_exe = "SLUS_011.91"
+known_sizes = [94080000]
+known_md5 = [
+  "0a3b9e0052b3f761958783cef3897b78",
+]
+known_sha1 = [
+  "8890a30311b8f5cb7f26b1e7e257ca25025228d6",
+]
+known_crc32 = [
+  "44947043",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Tom and Jerry in House Trap Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 2
+required_disc_fp = "4cedb37d18479e084d33ded08801d623ef326f4420c0648b4693c5755aa672d0"

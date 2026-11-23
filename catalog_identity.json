@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Tom and Jerry in House Trap",
+    "id": "SLUS-01191",
+    "boot_exe": "SLUS_011.91"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Tom and Jerry in House Trap (USA).cue",
+    "bin_name": "Tom and Jerry in House Trap (USA) (Track 1).bin",
+    "track_counts": [
+      2
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 94080000,
+      "md5": "0a3b9e0052b3f761958783cef3897b78",
+      "sha1": "8890a30311b8f5cb7f26b1e7e257ca25025228d6",
+      "crc32": "44947043"
+    },
+    "disc_fp": "4cedb37d18479e084d33ded08801d623ef326f4420c0648b4693c5755aa672d0"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x800137F0",
+    "text_size": "0x0002C000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 314,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

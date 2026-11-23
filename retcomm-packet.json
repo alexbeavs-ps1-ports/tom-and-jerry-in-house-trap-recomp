@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "tom-and-jerry-in-house-trap-psx",
+  "name": "Tom and Jerry in House Trap",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "tom-and-jerry-in-house-trap-recomp",
+  "rom_identity": {
+    "crc32": [
+      "44947043"
+    ],
+    "md5": [
+      "0a3b9e0052b3f761958783cef3897b78"
+    ],
+    "sha1": [
+      "8890a30311b8f5cb7f26b1e7e257ca25025228d6"
+    ],
+    "disc_serials": [
+      "SLUS-01191"
+    ],
+    "sizes": [
+      94080000
+    ],
+    "filenames": [
+      "Tom and Jerry in House Trap (USA).cue",
+      "Tom and Jerry in House Trap (USA) (Track 1).bin"
+    ],
+    "track_counts": [
+      2
+    ],
+    "disc_fps": [
+      "4cedb37d18479e084d33ded08801d623ef326f4420c0648b4693c5755aa672d0"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/tom-and-jerry-in-house-trap-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "tom-and-jerry-in-house-trap-*-windows-x64.zip",
+      "linux-x64": "tom-and-jerry-in-house-trap-*-linux-x64.zip",
+      "macos-arm64": "tom-and-jerry-in-house-trap-*-macos-arm64.zip",
+      "macos-x64": "tom-and-jerry-in-house-trap-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "tom_and_jerry_in_house_trap.exe",
+    "linux": "tom_and_jerry_in_house_trap",
+    "macos": "tom_and_jerry_in_house_trap"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/tom-and-jerry-in-house-trap-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
